@@ -1,0 +1,106 @@
+.facility-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 32px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .06);
+    transition: .25s ease;
+    height: 100%;
+}
+
+.facility-label{
+    color: #fff;
+    background: #f35b1f;
+    padding: 8px 20px;
+    display: inline-block;
+    border-radius: 4px 4px 0 0;
+    margin-bottom: 40px;
+}
+
+.facility-section{
+    background-color: #fff;
+    padding: 80px 0;   /* beri ruang atas-bawah */
+    display: flex;
+    align-items: center;
+}
+
+/* Icon */
+.facility-card img {
+    width: 90px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+/* Card hover */
+.facility-card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .10);
+    transform: translateY(-4px);
+}
+
+/* ===== RESPONSIVE FIX ===== */
+@media (max-width: 992px) {
+    .facility-card {
+        padding: 24px;
+        gap: 20px;
+    }
+    .facility-card img {
+        width: 75px;
+    }
+}
+
+@media (max-width: 768px) {
+    .facility-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 22px;
+        gap: 16px;
+    }
+    .facility-card img {
+        width: 65px;
+    }
+
+    .facility-section {
+        padding-top: 60px;
+        min-height: auto !important;
+        height: auto !important; /* INI YANG PENTING */
+        display: block; /* JANGAN FLEX DI MOBILE */
+    }
+}
+
+/* Title text refinement (opsional tapi estetis) */
+.facility-card h4 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Paragraph */
+.facility-card p {
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+@media (min-resolution: 115dpi) and (max-resolution: 140dpi) {
+    .facility-section{
+        height: 140dvh;
+    }
+
+    .facility-label{
+        font-size: 14px !important;
+        padding: 6px 16px !important;
+        margin-bottom: 30px !important;
+    }
+
+    .facility-icon img{
+        width: 60px !important;
+    }
+
+    .facility-text h3, .facility-text p{
+        font-size: 14px !important;
+    }
+
+    .facility-card{
+        width: 80% !important;
+    }
+}
