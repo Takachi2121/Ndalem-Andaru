@@ -65,7 +65,7 @@
 
 
     <div class="copyright bg-dark text-center text-white py-3 pt-4">
-        <p>Copyright © PT. Trah Propertindo {{ date('Y') }}. All Rights Reserved</p>
+        <p>Copyright © Andre Production {{ date('Y') }}. All Rights Reserved</p>
     </div>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>

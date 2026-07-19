@@ -27,6 +27,7 @@
       Setiap rumah adalah tempat<br><strong>kebahagiaan</strong> keluarga tumbuh.
     </h1>
     <p class="fs-5">Hunian nyaman dan aman, untuk setiap momen berharga bersama orang tersayang.</p>
+    <p class="fs-6">(Nomor yang tertera adalah nomor seseorang yang saya bantu.)</p>
     <a href="#" class="cta-btn2" id="simulasiKPR"><i class="fa-solid fa-house-chimney me-2"></i>Mulai Simulasi KPR</a>
   </div>
 
